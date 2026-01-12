@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>procurment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="Home-section">
+            <h2>Record Produce Procurement</h2>
+            <form id="procurementForm">
+                <input type="text" id="name" placeholder="Produce Name (e.g. maize)" required>
+                <input type="text" id="Type" placeholder="Type (Alphabets only)" pattern="[A-Za-z ]{2,}"
+                    title="At least 2 alphabetic characters" required>
+                <input type="date" id="pDate" required>
+                <input type="number" id="pTonnage" placeholder="Tonnage (min 100kg)" min="100" required>
+                <input type="number" id="pCost" placeholder="Cost in UgX (min 5 digits)" min="10000" required>
+                <input type="text" id="pDealer" placeholder="Dealer Name" minlength="2" required>
+                <select id="pBranch">
+                    <option value="Maganjo">Maganjo</option>
+                    <option value="Matugga">Matugga</option>
+                </select>
+                <input type="tel" id="pContact" placeholder="Contact (Phone)" required>
+                <input type="number" id="pPrice" placeholder="Selling Price" required>
+                <button type="submit" style="background: var(--success-green);"> Log Procurement</button>
+            </form>
+            <br>
+            <a href="kgl.html">Back to Home </a>
+            
+            
+        </div>
+        </div>
+</body>
+</html

@@ -1,0 +1,294 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+}
+.navbar {
+  /* background-color: #327fcd;
+  padding: 10px;
+  text-align: center; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: var(--white);
+  box-shadow: var(--shadow);
+}
+.nav-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  list-style: none;
+  gap: 40px;
+  color: #058a3c;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--primary-blue);
+  font-weight: bold;
+}
+#hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("images/hero-bg.jpg");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--white);
+}
+h1 {
+  color: #327fcd;
+  text-align: center;
+  margin-top: 20px;
+}
+header {
+  background: #327fcd;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+/* nav button {
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+} */
+/* main {
+  padding: 20px;
+  max-width: 800px;
+
+  margin: auto;
+} */
+.role-section {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: vae(--shadow);
+}
+form input,
+form select {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+button[type="submit"] {
+  background: #df0c0c;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 10px;
+  font-weight: bold;
+}
+/* Table Style */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th,
+table td {
+  padding: 12px;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+table th {
+  background-color: var(--primary-blue);
+  color: white;
+}
+:root {
+  --primary-blue: #327fcd;
+  --success-green: #058a3c;
+  --danger-red: #df0c0c;
+  --light-bg: #f4f4f4;
+  --white: #ffffff;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --dark-overlay: rgba(0, 0, 0, 0.5); /* For darker background effect */
+  --card-bg: rgba(255, 255, 255, 0.9); /* Slightly transparent card */
+}
+
+body {
+  font-family: "Arial", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: var(--light-bg);
+}
+
+/* Login Page Specific Styles */
+.login-page {
+  background-image: url("https://image.pollinations.ai/prompt/blurred%20image%20of%20a%20vibrant%20open-air%20produce%20market%20at%20sunrise,%20golden%20light%20streaming%20through%20stalls,%20fresh%20vegetables%20and%20fruits%20in%20wooden%20crates,%20soft%20bokeh%20effect,%20warm%20tones,%20rustic%20feel,%20food%20photography"); /* Use the generated image URL */
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh; /* Full viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: #333; /* Default text color for contrast */
+}
+
+/* Optional: Add a subtle overlay to make text more readable */
+.login-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--dark-overlay);
+  backdrop-filter: blur(3px); /* Add a slight blur to the background image */
+  z-index: 0;
+}
+
+.login-container {
+  z-index: 1; /* Ensure content is above the overlay */
+  padding: 20px;
+  width: 100%;
+  max-width: 400px; /* Limit card width */
+}
+
+.login-card {
+  background-color: var(--card-bg);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.login-card .logo {
+  color: var(--primary-blue);
+  margin-bottom: 20px;
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.login-card h2 {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* Input Group for icons */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--primary-blue);
+  font-size: 1.1em;
+}
+
+.input-group input {
+  width: calc(100% - 30px); /* Adjust width for padding */
+  padding: 12px 15px 12px 45px; /* Adjust padding for icon */
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  outline: none;
+  transition: border-color 0.3s;
+  box-sizing: border-box; /* Include padding in element's total width and height */
+}
+
+.input-group input:focus {
+  border-color: var(--primary-blue);
+}
+
+.login-card button[type="submit"] {
+  background: var(--primary-blue);
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 15px;
+  font-weight: bold;
+  border-radius: 8px;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-card button[type="submit"]:hover {
+  background-color: #276bb6; /* Slightly darker blue on hover */
+}
+
+/* General styles (from previous code, ensure they are compatible or update them) */
+.container {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.role-section {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  margin-top: 20px;
+}
+
+/* Ensure the navbar styling remains consistent */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: var(--white);
+  box-shadow: var(--shadow);
+  position: sticky; /* Make navbar stick to top */
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--primary-blue);
+  font-weight: bold;
+  padding: 5px 0;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #276bb6;
+}
+
+/* Re-apply button styles if they were overwritten */
+button {
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    opacity 0.3s ease;
+}
+
+button[type="submit"] {
+  /* For other pages like Procurement/Sales */
+  background: var(--primary-blue);
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+button[type="submit"]:hover {
+  opacity: 0.9;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="role-section">
+            <h2>Record Sale / Credit Sale</h2>
+            <form id="salesForm">
+                <select id="salesProduce">
+                    <option value="maize">Maize Grains</option>
+                    <option value="soya">Soya Beans</option>
+                </select>
+                <input type="number" id="salesTonnage" placeholder="Tonnage to Sell" required>
+                <input type="number" id="salesPaid" placeholder="Amount Paid (min 5 digits)" min="10000" required>
+                <input type="text" id="salesBuyer" placeholder="Buyer Name" minlength="2" required>
+                <input type="text" id="salesAagent" placeholder="Agent Name" minlength="2" required>
+
+                <div class="credit-toggle">
+                    <label><input type="checkbox" id="isCredit"> Deferred Payment (Credit)</label>
+                </div>
+
+                <div id="creditFields" style="display:none;">
+                    <input type="text" id="sNIN" placeholder="National ID (NIN)">
+                    <input type="text" id="sLocation" placeholder="Location" minlength="2">
+                    <input type="date" id="sDueDate">
+                </div>
+                <button type="submit">Process Transaction</button>
+            </form>
+        </section>
+</body>
+</html>
